@@ -1,1 +1,1 @@
-Welcome to the mvc wiki!
+以后更新的公共配置等信息，将会在这里展示！
